@@ -1,6 +1,6 @@
 # Agent instructions — Sailfish workspace
 
-Baseline version: 1.7.0 (2026-11-25).
+Baseline version: 1.8.0 (2026-11-28).
 
 These are operational instructions for coding assistants. Contributors should
 start with CONTRIBUTING.md. The human maintainer retains responsibility for
@@ -19,6 +19,7 @@ merge and release decisions.
 - Use one spec/plan/task set per feature. Keep the session handoff in a local file outside the repositories (agent-governance.md). Do not create speculative app/common-library repositories.
 - Run checks appropriate to the change; record failures and limitations. Never label unexecuted tests as passed.
 - Test doubles, demos and fixtures of a device or service behave as measured on it (dated, cited); unmeasured behaviour is marked invented and is an open risk. Specs list every end state of a stateful feature; results say what ran on the real device and what on a double (principles 1.8.0, "Measured behaviour").
+- A library for a device or service passes on everything it sends; what the app offers and what follows is decided in the app (its model subclasses or QML). App choices left in the library are app-set options, named. Moving a responsibility between library and app is the maintainer's decision, with options and cost stated first (principles 1.9.0, "Library and app").
 - Child repositories must contain this essential baseline themselves: a parent file outside their Git root is not assumed loaded. Copy changes with baseline version and reviewed diff.
 
 ## Mandatory review gate (maintainer instruction, 2026-10-15)
